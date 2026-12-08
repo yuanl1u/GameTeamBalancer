@@ -1,71 +1,69 @@
 {
     "c罗": {
-        "win_rate": 45.65,
-        "games": 46,
-        "win": 21,
-        "loss": 25,
+        "win_rate": 46.94,
+        "games": 49,
+        "win": 23,
+        "loss": 26,
         "lane": [
             "中单"
         ]
     },
     "杰尼龟": {
-        "win_rate": 49.18,
-        "games": 61,
-        "win": 30,
+        "win_rate": 50.0,
+        "games": 62,
+        "win": 31,
         "loss": 31,
         "lane": [
             "打野",
+            "中单",
+            "射手",
             "辅助"
         ]
     },
     "小鸡": {
-        "win_rate": 48.15,
-        "games": 54,
-        "win": 26,
-        "loss": 28,
+        "win_rate": 48.21,
+        "games": 56,
+        "win": 27,
+        "loss": 29,
         "lane": [
-            "上单",
-            "打野",
-            "中单",
-            "辅助"
+            "打野"
         ]
     },
     "小超梦": {
-        "win_rate": 61.54,
-        "games": 39,
-        "win": 24,
-        "loss": 15,
+        "win_rate": 61.9,
+        "games": 42,
+        "win": 26,
+        "loss": 16,
         "lane": [
             "上单"
         ]
     },
     "老头": {
-        "win_rate": 63.46,
-        "games": 52,
-        "win": 33,
-        "loss": 19,
+        "win_rate": 61.82,
+        "games": 55,
+        "win": 34,
+        "loss": 21,
         "lane": [
-            "上单",
-            "中单"
+            "中单",
+            "射手"
         ]
     },
     "左蛋": {
-        "win_rate": 63.83,
-        "games": 47,
-        "win": 30,
-        "loss": 17,
+        "win_rate": 62.0,
+        "games": 50,
+        "win": 31,
+        "loss": 19,
         "lane": [
             "辅助"
         ]
     },
     "大快龙": {
-        "win_rate": 48.08,
-        "games": 52,
-        "win": 25,
-        "loss": 27,
+        "win_rate": 48.15,
+        "games": 54,
+        "win": 26,
+        "loss": 28,
         "lane": [
-            "打野",
-            "辅助"
+            "打野"
         ]
     },
     "波加曼": {
@@ -80,30 +78,29 @@
         ]
     },
     "dodo": {
-        "win_rate": 40.0,
-        "games": 25,
+        "win_rate": 38.46,
+        "games": 26,
         "win": 10,
-        "loss": 15,
+        "loss": 16,
         "lane": [
-            "上单",
-            "中单"
+            "中单",
+            "射手"
         ]
     },
     "豪力给": {
-        "win_rate": 54.93,
-        "games": 71,
-        "win": 39,
-        "loss": 32,
+        "win_rate": 55.41,
+        "games": 74,
+        "win": 41,
+        "loss": 33,
         "lane": [
-            "射手",
-            "辅助"
+            "射手"
         ]
     },
     "木守宫": {
-        "win_rate": 47.3,
-        "games": 74,
-        "win": 35,
-        "loss": 39,
+        "win_rate": 48.05,
+        "games": 77,
+        "win": 37,
+        "loss": 40,
         "lane": [
             "上单"
         ]
@@ -119,10 +116,10 @@
         ]
     },
     "xmm": {
-        "win_rate": 40.0,
-        "games": 35,
-        "win": 14,
-        "loss": 21,
+        "win_rate": 39.47,
+        "games": 38,
+        "win": 15,
+        "loss": 23,
         "lane": [
             "射手",
             "辅助"
@@ -158,13 +155,13 @@
         ]
     },
     "丁宝": {
-        "win_rate": 51.67,
-        "games": 60,
-        "win": 31,
-        "loss": 29,
+        "win_rate": 50.79,
+        "games": 63,
+        "win": 32,
+        "loss": 31,
         "lane": [
-            "打野",
-            "中单"
+            "中单",
+            "辅助"
         ]
     },
     "猴": {
