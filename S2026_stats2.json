@@ -1,18 +1,18 @@
 {
     "c罗": {
-        "win_rate": 47.06,
-        "games": 51,
+        "win_rate": 44.44,
+        "games": 54,
         "win": 24,
-        "loss": 27,
+        "loss": 30,
         "lane": [
             "中单"
         ]
     },
     "杰尼龟": {
-        "win_rate": 50.0,
-        "games": 64,
+        "win_rate": 47.76,
+        "games": 67,
         "win": 32,
-        "loss": 32,
+        "loss": 35,
         "lane": [
             "打野",
             "中单",
@@ -20,27 +20,27 @@
         ]
     },
     "小鸡": {
-        "win_rate": 48.28,
-        "games": 58,
-        "win": 28,
+        "win_rate": 50.82,
+        "games": 61,
+        "win": 31,
         "loss": 30,
         "lane": [
             "打野"
         ]
     },
     "小超梦": {
-        "win_rate": 61.36,
-        "games": 44,
-        "win": 27,
+        "win_rate": 63.83,
+        "games": 47,
+        "win": 30,
         "loss": 17,
         "lane": [
             "上单"
         ]
     },
     "老头": {
-        "win_rate": 61.4,
-        "games": 57,
-        "win": 35,
+        "win_rate": 63.33,
+        "games": 60,
+        "win": 38,
         "loss": 22,
         "lane": [
             "中单",
@@ -57,19 +57,19 @@
         ]
     },
     "大快龙": {
-        "win_rate": 48.21,
-        "games": 56,
-        "win": 27,
+        "win_rate": 50.85,
+        "games": 59,
+        "win": 30,
         "loss": 29,
         "lane": [
             "打野"
         ]
     },
     "波加曼": {
-        "win_rate": 56.25,
-        "games": 32,
+        "win_rate": 51.43,
+        "games": 35,
         "win": 18,
-        "loss": 14,
+        "loss": 17,
         "lane": [
             "打野",
             "中单",
@@ -77,9 +77,9 @@
         ]
     },
     "dodo": {
-        "win_rate": 38.46,
-        "games": 26,
-        "win": 10,
+        "win_rate": 44.83,
+        "games": 29,
+        "win": 13,
         "loss": 16,
         "lane": [
             "中单",
@@ -87,19 +87,19 @@
         ]
     },
     "豪力给": {
-        "win_rate": 55.26,
-        "games": 76,
+        "win_rate": 53.16,
+        "games": 79,
         "win": 42,
-        "loss": 34,
+        "loss": 37,
         "lane": [
             "射手"
         ]
     },
     "木守宫": {
-        "win_rate": 48.1,
-        "games": 79,
+        "win_rate": 46.34,
+        "games": 82,
         "win": 38,
-        "loss": 41,
+        "loss": 44,
         "lane": [
             "上单"
         ]
